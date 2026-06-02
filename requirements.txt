@@ -1,0 +1,7 @@
+streamlit
+scholarly
+sentence_transformers
+transformers
+torch
+PyMuPDF
+numpy
